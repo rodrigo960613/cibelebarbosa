@@ -11,26 +11,25 @@ export default function Hero() {
   <svg viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true" style={{ position: "absolute", left: "0", right: "0", bottom: "24px", width: "100%", height: "120px", pointerEvents: "none" }}>
     <path d="M0 35 C 200 -5 380 20 560 80 S 900 150 1100 130 S 1340 100 1440 115" fill="none" stroke="#8B6E2F" strokeWidth="1.2" opacity=".6" vectorEffect="non-scaling-stroke"></path>
   </svg>
-  <div style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", display: "flex", flexWrap: "wrap", alignItems: "flex-start", justifyContent: "center", gap: "56px 64px" }}>
-
-    <div style={{ flex: "1 1 440px", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "32px" }}>
-      <div className="lockup" style={{ width: "100%", maxWidth: "300px" }}>
-        <svg viewBox="325 45 570 270" role="img" aria-label="Cibele Barbosa, Studio de Estética" style={{ display: "block", width: "100%", height: "auto" }}>
-          <g fill="none" stroke="#8B6E2F" strokeWidth="20" strokeLinejoin="miter" transform="translate(300 40) scale(0.25)">
-            <path d="M647 107 A338 338 0 1 0 426 732"></path>
-            <path d="M532 730 A338 338 0 0 0 640 676"></path>
-            <path d="M481 553 H776 A161 161 0 0 1 776 875 H481 V240 H757 A156.5 156.5 0 0 1 757 553 H481"></path>
+  <header className="site-header">
+    <a className="lockup" href="#topo" aria-label="Cibele Barbosa, Studio de Estética — início">
+      <svg viewBox="325 45 570 270" aria-hidden="true" style={{ display: "block", width: "100%", height: "auto" }}>
+        <g fill="none" stroke="#8B6E2F" strokeWidth="20" strokeLinejoin="miter" transform="translate(300 40) scale(0.25)">
+          <path d="M647 107 A338 338 0 1 0 426 732"></path>
+          <path d="M532 730 A338 338 0 0 0 640 676"></path>
+          <path d="M481 553 H776 A161 161 0 0 1 776 875 H481 V240 H757 A156.5 156.5 0 0 1 757 553 H481"></path>
+        </g>
+        <g fontFamily="Raleway, Montserrat, 'Helvetica Neue', Arial, sans-serif">
+          <g fill="#85703F" fontSize="90" fontWeight="250">
+            <text x="571" y="135" textLength="247" lengthAdjust="spacingAndGlyphs">Cibele</text>
+            <text x="574" y="219" textLength="313" lengthAdjust="spacingAndGlyphs">Barbosa</text>
           </g>
-          <g fontFamily="Raleway, Montserrat, 'Helvetica Neue', Arial, sans-serif">
-            <g fill="#85703F" fontSize="90" fontWeight="250">
-              <text x="571" y="135" textLength="247" lengthAdjust="spacingAndGlyphs">Cibele</text>
-              <text x="574" y="219" textLength="313" lengthAdjust="spacingAndGlyphs">Barbosa</text>
-            </g>
-            <text x="341" y="309" fill="#8A7340" fontSize="21" fontWeight="600" textLength="536" lengthAdjust="spacing">STUDIO DE ESTÉTICA</text>
-          </g>
-        </svg>
-      </div>
-      <nav className="topnav" aria-label="Principal" style={{ position: "fixed", right: "max(calc((100vw - 1200px) / 2), clamp(20px,5vw,64px))", top: "16px", zIndex: "5", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "4px 32px", fontSize: "12px", letterSpacing: ".2em", textTransform: "uppercase", fontWeight: "400" }}>
+          <text x="341" y="309" fill="#8A7340" fontSize="21" fontWeight="600" textLength="536" lengthAdjust="spacing">STUDIO DE ESTÉTICA</text>
+        </g>
+      </svg>
+    </a>
+    <nav className="topnav" aria-label="Principal" style={{ position: "static", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "4px 32px", fontSize: "12px", letterSpacing: ".2em", textTransform: "uppercase", fontWeight: "400" }}>
+      <a className="hide-sm" href="#topo" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", color: "#4F463A" }}>Início</a>
       <a className="hide-sm" href="#servicos" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", color: "#4F463A" }}>Serviços e valores</a>
       <a className="hide-sm" href="#studio" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", color: "#4F463A" }}>Studio</a>
       <a className="hide-sm" href="#contato" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", color: "#4F463A" }}>Contato</a>
@@ -39,6 +38,7 @@ export default function Hero() {
       <details className="mm">
         <summary aria-label="Abrir menu"><span className="bar b1"></span><span className="bar b2"></span><span className="bar b3"></span></summary>
         <div className="mm-panel">
+          <a onClick={fechar} href="#topo">Início</a>
           <a onClick={fechar} href="#servicos">Serviços e valores</a>
           <a onClick={fechar} href="#studio">Studio</a>
           <a onClick={fechar} href="#contato">Contato</a>
@@ -47,6 +47,11 @@ export default function Hero() {
         </div>
       </details>
     </nav>
+  </header>
+  <div style={{ position: "relative", maxWidth: "1200px", margin: "0 auto", display: "flex", flexWrap: "wrap", alignItems: "flex-start", justifyContent: "center", gap: "56px 64px" }}>
+
+    <div style={{ flex: "1 1 440px", minWidth: "0", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "32px" }}>
+      <div className="lockup-slot" aria-hidden="true"></div>
       <p style={{ margin: "0", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "6px 14px", fontSize: "12px", fontWeight: "400", letterSpacing: ".28em", textTransform: "uppercase", color: "#6B6153" }}><span aria-hidden="true" style={{ display: "inline-block", width: "40px", height: "1px", background: "#8B6E2F" }}></span><span>Atendimentos personalizados</span></p>
       <h1 style={{ margin: "0", fontFamily: "'Raleway','Montserrat',system-ui,sans-serif", fontSize: "clamp(2.6rem,6vw,5rem)", fontWeight: "200", lineHeight: "1.06", letterSpacing: "-.01em", color: "#6F561C", textWrap: "balance" }}>Beleza que valoriza a sua <em style={{ fontFamily: "'Cormorant Garamond',Georgia,'Times New Roman',serif", fontWeight: "500", color: "#8B6E2F" }}>essência.</em></h1>
       <p style={{ margin: "0", maxWidth: "440px", fontSize: "18px", lineHeight: "1.7", color: "#4F463A", textWrap: "pretty" }}>agende seu horário e permita-se viver essa experiência.</p>
