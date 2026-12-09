@@ -30,7 +30,7 @@ export default function Hero() {
           </g>
         </svg>
       </div>
-      <nav className="topnav" aria-label="Principal" style={{ position: "absolute", right: "0", top: "20px", zIndex: "5", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "4px 32px", fontSize: "12px", letterSpacing: ".2em", textTransform: "uppercase", fontWeight: "400" }}>
+      <nav className="topnav" aria-label="Principal" style={{ position: "fixed", right: "max(calc((100vw - 1200px) / 2), clamp(20px,5vw,64px))", top: "16px", zIndex: "5", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "4px 32px", fontSize: "12px", letterSpacing: ".2em", textTransform: "uppercase", fontWeight: "400" }}>
       <a className="hide-sm" href="#servicos" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", color: "#4F463A" }}>Serviços e valores</a>
       <a className="hide-sm" href="#studio" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", color: "#4F463A" }}>Studio</a>
       <a className="hide-sm" href="#contato" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", color: "#4F463A" }}>Contato</a>
